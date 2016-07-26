@@ -6,8 +6,7 @@ My name is [Christopher Ryan Butler](http://christoryan@steemit.com)<b>
 
 
 
-
-![Let's start from the beginning ](https://www.steemimg.com/image/AKMtI)
+https://www.steemimg.com/image/AKMtI
 
 
 
